@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "678185146747",
+    "project_id": "clinica4-b435d",
+    "storage_bucket": "clinica4-b435d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:678185146747:android:15f6e815dec1ba808d45de",
+        "android_client_info": {
+          "package_name": "com.example.clinica4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDk0IZ3M0Ftfole7QmM2aVzP89TJBhh2gc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
